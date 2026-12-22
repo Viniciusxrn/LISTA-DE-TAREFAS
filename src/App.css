@@ -1,0 +1,89 @@
+*
+{
+  margin:0px;
+  padding:0px;
+}
+#app
+{
+  height:100vh;
+  background-color:cornflowerblue;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+#TITLE
+{
+  color:white;
+  
+}
+#Body
+{
+
+}
+@keyframes book {
+  0%
+  {
+    transform:scaleY(1);
+  }
+  50%
+  {
+    transform:scaleY(1.1);
+  }
+  100%
+  {
+    transform:scaleY(1);
+  }
+}
+#ImageOne
+{
+  height:130px;
+  width:130px;
+  animation-name:book;
+  animation-iteration-count:infinite;
+  animation-duration:2s;
+}
+input
+{
+  font-family:'Times New Roman', Times, serif;
+  outline:none;
+  width:220px;
+}
+#ok
+{
+  cursor:pointer;
+  font-family:'Times New Roman', Times, serif;
+  width:80px;
+  transition:1s;
+}
+#ok:hover
+{
+  background-color:pink;
+}
+.exitTask
+{
+  background-color:pink;
+  height:25px;
+  width:300px;
+  border:2px solid black;
+  border-radius:4px;
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:5px;
+}
+.imageLixo
+{
+  height:18px;
+  width:18px;
+}
+.okTwo
+{
+  width:80px;
+  cursor:pointer;
+}
+.okTwo:hover
+{
+  background-color:rgb(8, 119, 119);
+}
